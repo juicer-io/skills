@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "juicer",
+  "version": "2.0.1",
+  "description": "Juicer connects Hermes to your Juicer account: look up public social posts and profiles for a keyword, hashtag or handle, build, moderate and embed social feeds on a website, read feed analytics, and schedule or publish posts to your connected social channels. One remote MCP server and one skill, no local code.",
+  "author": {
+    "name": "Juicer",
+    "email": "team@juicer.io",
+    "url": "https://www.juicer.io"
+  },
+  "homepage": "https://developers.juicer.io",
+  "repository": "https://github.com/juicer-io/skills",
+  "license": "MIT",
+  "keywords": [
+    "juicer",
+    "social-media",
+    "social-data",
+    "social-listening",
+    "social-feeds",
+    "publishing",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "juicer": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
