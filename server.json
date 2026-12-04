@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.juicer-io/juicer",
+  "title": "Juicer",
+  "description": "Schedule and publish social posts, build website social feeds and look up public posts.",
+  "version": "0.2.0",
+  "websiteUrl": "https://developers.juicer.io/mcp-server",
+  "repository": {
+    "url": "https://github.com/juicer-io/skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/juicer-io/skills/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.juicer.io/mcp"
+    }
+  ]
+}
