@@ -13,8 +13,10 @@ handle's content from one or more social platforms, wants to monitor brand or
 competitor mentions, or wants a social feed, social wall or social media embed
 on a website.
 
-Do NOT use for publishing or scheduling posts to social networks, for a
-platform's own native API, or for scraping.
+For publishing or scheduling posts to social networks, use the
+`juicer-social-publishing` skill in this repo: the connector has the tools,
+this skill does not cover them. Do NOT use for a platform's own native API or
+for scraping.
 
 ## Two products, one connector
 
@@ -38,7 +40,7 @@ when the account already has feeds.
 
 ## How to call it
 
-The **Juicer connector** (MCP) ships with this plugin: 33 tools, one per API
+The **Juicer connector** (MCP) ships with this plugin: 52 tools, one per API
 operation, served from `https://api.juicer.io/mcp`. It works in claude.ai,
 Cowork and Claude Code. Auth is OAuth in the browser; you never handle a key.
 There is no other path: if the connector is not connected, tell the user to
@@ -118,7 +120,7 @@ Confirm what the account can do with `get_account` before promising anything.
 | Platform per call | Credits |
 |---|---|
 | Facebook | 6 |
-| Instagram, TikTok, LinkedIn | 3 |
+| LinkedIn | 3 |
 | Every other platform | 1 |
 
 - Charged per platform that succeeds, per call, on `get_data_posts` and
@@ -130,8 +132,8 @@ Confirm what the account can do with `get_account` before promising anything.
   `credits.top_up_balance`, `credits.refills_on`, `credits.sandbox`,
   `credits.cost_per_call`. Read it before any multi-call plan and tell the
   user what the plan will cost.
-- A single Instagram + TikTok + X sweep costs 7 credits per page. Three pages
-  on a Sandbox key is most of its lifetime budget. Prefer one platform per
+- A single Instagram + TikTok + X sweep costs 3 credits per page. Ten pages
+  on a Sandbox key is its whole lifetime budget. Prefer one platform per
   question, and stop paging when `has_more` is false.
 - At 0 credits every Integration tool keeps working; only `/data/*` is
   blocked.
