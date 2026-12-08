@@ -88,6 +88,35 @@ cp -r skills/juicer-content-loop ~/.claude/skills/
 **Then ask:** "plan next week's posts for us", and give it the brand brief it
 asks for.
 
+## Also in this repo: `juicer-social-publishing`
+
+A third skill for the same Juicer connection. It schedules and publishes your
+own posts from chat to Instagram, Facebook, LinkedIn, TikTok, X, YouTube,
+Reddit, Bluesky, Pinterest, Threads, Google Business Profile, Snapchat and
+Telegram, lists what is scheduled or failed, moves or withdraws posts and
+reports likes, comments and views.
+
+- **You approve what goes out.** A post the assistant wrote or chose is shown
+  first and waits for your yes. A message that already gives the exact text,
+  the account and the time counts as the yes. A scheduled or unattended run
+  never publishes.
+- **What it costs.** Publishing does not spend Juicer credits. Each social
+  account connected for publishing is billed monthly. See
+  [API pricing](https://www.juicer.io/api/pricing).
+- **Limits.** 50 posts to X per 24 hours. A post that already went out on
+  Instagram or TikTok cannot be deleted from here. Pinterest, Google Business
+  Profile, Snapchat, Telegram and Threads report no counts.
+
+It is **not** part of the `juicer` plugin above, so install it by hand. It
+contains no scripts: Markdown only.
+
+```bash
+cp -r skills/juicer-social-publishing ~/.claude/skills/
+```
+
+**Then ask:** "what do I have scheduled this week?" or "post this to our
+LinkedIn page tomorrow at 9".
+
 ## Also in this repo: `product-promo-video`
 
 A second, separate skill that makes short motion-graphics product videos (kinetic text,
