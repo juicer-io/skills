@@ -58,6 +58,36 @@ cp -r skills/juicer ~/.claude/skills/
 our Instagram and TikTok on the homepage", "pull last week's posts for
 #coffee on Instagram and X". Invoke it directly with `/juicer` (`/juicer:juicer` when installed as a plugin).
 
+## Also in this repo: `juicer-content-loop`
+
+A second skill for the same Juicer connection. It runs a brand's weekly social
+media loop in five steps: listen to what named accounts, hashtags and keywords
+are posting, draft original posts in your voice from what is performing, ask
+you to approve each draft by number, schedule the approved posts to your
+connected channels and report how they did.
+
+- **Nothing is scheduled without your yes** to that specific draft, and a
+  scheduled or unattended run only proposes.
+- **Original work only.** Other people's posts are evidence of what works. The
+  skill does not copy their sentences, quote them or reuse their media.
+- **What it costs.** Lookups spend Juicer credits. Publishing needs at least
+  one social account connected to Juicer as a publishing channel, which is
+  paid on every plan. The listen and draft steps work on the free Sandbox
+  plan. See [API pricing](https://www.juicer.io/api/pricing).
+- **Limits.** LinkedIn, X and Instagram can be read by named account and by
+  hashtag, not by keyword. Keyword search works on Reddit and TikTok. The
+  skill writes text and does not make images or video.
+
+It is **not** part of the `juicer` plugin above, so install it by hand. It
+contains no scripts: Markdown only.
+
+```bash
+cp -r skills/juicer-content-loop ~/.claude/skills/
+```
+
+**Then ask:** "plan next week's posts for us", and give it the brand brief it
+asks for.
+
 ## Also in this repo: `product-promo-video`
 
 A second, separate skill that makes short motion-graphics product videos (kinetic text,
